@@ -1,0 +1,956 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CreatedSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DuplicateIdentity" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DuplicateName" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DuplicatePhone" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Identity number cannot exceed 50 characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MustAddNewParticipants" xml:space="preserve">
+    <value />
+  </data>
+  <data name="IdentityNumberIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NameCannotExceed200Characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NameIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PhoneNumberCannotExceed20Digits" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RetrievedSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouMustAddTeamMember" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NewsPaperNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AtLeastOneAttachmentIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AtLeastOneReferralNoteIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NoteIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SecretLevelIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FileTybeIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FileNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="GetSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AllTeamMember" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouDontHavePermissionToAccessThisCase" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouCantMakeSecretLevellowOnlyBigger" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereIsNoStudyToReferTo" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UserCan`tConnectToThisLegal" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AllParticipantsMustHaveTheSameWeight" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TotalWeightMustBeEqual100" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidSecretLevel" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SecretLevelCannotBeDowngraded" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequestBodyCannotBeNull" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SummaryMaxLength" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LawsuitDescriptionMaxLength" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AttributionMaxLength" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidSecretLevelId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidLawsuitTypeId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DeletedAttachmentIdsInvalid" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseCategoriesInvalid" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseOpeningKeysInvalid" xml:space="preserve">
+    <value />
+  </data>
+  <data name="StageIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidPleadingStageId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidCaseStatusId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LawsuitRequestDescriptionRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LawsuitRequestDescriptionMaxLength" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AttachmentIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidAttachmentSecretLevelId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidCaseRelationReference" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RelatedReferenceIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStatusIsPendingTeamFormation" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DontHavePermission" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LKPleadingStageIdNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LkCaseStatusNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CantAccess" xml:space="preserve">
+    <value />
+  </data>
+  <data name="StudyNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalStudy" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Legalparticipant" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalCertified" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalRepresntor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PhoneNumberIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseId is required" xml:space="preserve">
+    <value />
+  </data>
+  <data name="IdentityNumberCannotExceed50Characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NoteCannotExceed2000Characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DeletedSuccessfully" xml:space="preserve">
+    <value>Deleted successfully</value>
+  </data>
+  <data name="AddedSuccessfully" xml:space="preserve">
+    <value>Added successfully</value>
+  </data>
+  <data name="AttachmentsRequired" xml:space="preserve">
+    <value>Attachments are required</value>
+  </data>
+  <data name="TheFileIsEmpty" xml:space="preserve">
+    <value>The file is empty</value>
+  </data>
+  <data name="InvalidSourceType" xml:space="preserve">
+    <value>Invalid source type</value>
+  </data>
+  <data name="SecretLevelRequired" xml:space="preserve">
+    <value>Secret level is required</value>
+  </data>
+  <data name="CaseStageSessionNotFound" xml:space="preserve">
+    <value>Case stage session not found</value>
+  </data>
+  <data name="InvalidCaseNewsPaperType" xml:space="preserve">
+    <value>Invalid case newspaper type</value>
+  </data>
+  <data name="TemplateIdRequired" xml:space="preserve">
+    <value>Template ID is required</value>
+  </data>
+  <data name="AttachmentMustExist" xml:space="preserve">
+    <value>Attachment must exist</value>
+  </data>
+  <data name="CaseStageIdRequired" xml:space="preserve">
+    <value>Case stage ID is required</value>
+  </data>
+  <data name="CaseStageNotFound" xml:space="preserve">
+    <value>Case stage not found</value>
+  </data>
+  <data name="FileTypeIsNotAllowed" xml:space="preserve">
+    <value>File type is not allowed</value>
+  </data>
+  <data name="FileSizeIsTooLarge" xml:space="preserve">
+    <value>File size is too large</value>
+  </data>
+  <data name="AttachmentTypeIsRequired" xml:space="preserve">
+    <value>Attachment type is required</value>
+  </data>
+  <data name="CaseStageIsDeletedSuccessfully" xml:space="preserve">
+    <value>Case stage deleted successfully</value>
+  </data>
+  <data name="NoComments" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UserNotAuthorized" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MentionUserNotInCaseTeam" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NewsPaperIdIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CommentIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TheCourtTypeNotFound" xml:space="preserve">
+    <value>The Court Type Not Found</value>
+    <comment>The Court Type for this add court area not found</comment>
+  </data>
+  <data name="NotApprovedForDeposit" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStatusNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageMustBeInProgress" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundCaseStage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LawsuitTypeNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CourtTypeNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotExecution" xml:space="preserve">
+    <value>Not Execution</value>
+    <comment>Not Execution</comment>
+  </data>
+  <data name="DateExchangeMemePassed" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ReferralNotesNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidCourtTypeId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidCaseDirectionId" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NameNotNULL" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NameMustNotEmpty" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AttachmentNameCannotExceed255Characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AttachmentFileIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DescriptionCannotExceed1000Characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NoteCannotExceed500Characters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SecretLevelMustNotEmpty" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DefenseTextRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DefenseTypeIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ReasonIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereIsNoAppealStage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageMustBeExecution" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PleadingStageIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundPreviosCaseStage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ClaimPerformanceSuccess" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PleadingStageNotFound" xml:space="preserve">
+    <value>PleadingStageNotFound</value>
+  </data>
+  <data name="RegulatoryDurationMustBeBeforeNow" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidRegulatoryDuration" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FailedToAdd" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LawsuitTypeIdIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ArabicNameIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ArabicNameMaxLength" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ArabicNameAlreadyExists" xml:space="preserve">
+    <value />
+  </data>
+  <data name="EnglishNameIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="EnglishNameMaxLength" xml:space="preserve">
+    <value />
+  </data>
+  <data name="EnglishNameAlreadyExists" xml:space="preserve">
+    <value />
+  </data>
+  <data name="OneSessionStillInprogress" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotDeleteSeedRecord" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereIsNoSupervisorOrLegalSecretry" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidRegulatoryDurationType" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RegulatoryDurationIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ArabicNameRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="EnglishNameRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NumberOfDaysMustBeGreaterThanZero" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TheLKCaseDirectionNotFound" xml:space="preserve">
+    <value>IsLKCaseDirectionFound</value>
+  </data>
+  <data name="CanNotDeleteAsItAddByAdmin" xml:space="preserve">
+    <value>CanNotDeleteAsItAddByAdmin</value>
+  </data>
+  <data name="StudyingObjectionRequestNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseDirectionNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseDirectionIdIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageIsNotDeleted" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RivalAttachmentReuired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseNewspaperRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RegularDurationNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalStudyNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ReplyTypeRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidRivalNewspapers" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AddDefensegRPCFailed" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Youarenotamemberinthiscase" xml:space="preserve">
+    <value />
+  </data>
+  <data name="sourceTypeIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SecretaryTechnicalOfficeIsNotInProgress" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseIsNotAwaitingFinalReport" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CurrentMemoIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CurrentMemoNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="legalSecretaryMemberNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ExecutionCaseStageAlreadyExists" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotRequestPleading" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStatusNotDeposited" xml:space="preserve">
+    <value />
+  </data>
+  <data name="WeightMustNotExceed100" xml:space="preserve">
+    <value />
+  </data>
+  <data name="OnlyRepresntorAllowedInThisState" xml:space="preserve">
+    <value />
+  </data>
+  <data name="OnlyOneNewsPaperPerPleading" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageAlreadyFinished" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NewspaperAlreadyExistInCaseStage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidClaimedStatus" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageDeletion" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidSessionDate" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidSessionTime" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DefaultLegalSupervisorIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundCaseNewsPaper" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouAreNotAuthorizedToPerformThisAction" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundLegalParticipant" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThisMemberNotIncludeThisCase" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PassingCaseNewsPaperSuccess" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundNextMember" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundLegalRepresntor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NoDefences" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PleadingIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ExectionDocumentRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="IsclaimedRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PleadingStageShouldBeExecution" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CurrentTeammemberNotaTeamMemberInLastStage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereIsNoExecutionStudy" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AddSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="OnlyTheUserWhoCreatedTheStageCanAddReferral" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UpdatedSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotAuthorizedToEditCaseGeneralNote" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseGeneralNoteNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseGeneralNoteNotFound1" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UnAuthorizedToAddMemoForBOG" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UserNotAllowed" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereisNoExecutionRepresntor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereisNoPleadingRepresntor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SessionNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SessionIdIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageIdIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MemberNotActive" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageHasSessions" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageHasAttachments" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageHasNewsPapers" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouCannotDeleteSessionReportBecauseCaseStageSessionIsInProgress" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SessionReportNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageHasSessionsPleaseSelectASession" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UnAuthorizedToAddMemoForRival" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotAddMemo" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseStageRequest" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalRepresntorOnlyCanTakeAction" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TeamMembersUserIdsMustBeUnique" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DuplicateTeamMember" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotDelete" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouAreNotStudierOrRepersentor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SessionDateConflict" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TheSessionDateMustEnd" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CourtAreaIdRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SessionDateRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DateExchangeMemoRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotEditSessionLaterStagesExist" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotEditSessionLaterSessionExist" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotEditPassedSession" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ReferralDoneSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MustCaseIsUnderFollowUp" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotDeleteSessionNotFinished" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LawsuitDateIsRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotDeleteSessionInImplementStage" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RoleMentionNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SuperVisorNotfound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereIsNoSupervisorOrLegalSecretryInprogressAndCaseStatusMustBeIncomingOrPendingTeamFormation" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CurrentUserNoSecrterOrSupervisor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Nostudy" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ThereIsNoSecrterOrSupervisorInProgress" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotEditSessionReportWithJudgmentFile" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FinalReportNotAddedYet" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseNewsPaperReturnedSuccess" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalSupervisor" xml:space="preserve">
+    <value />
+  </data>
+  <data name="LegalSecretary" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TechnicalOffice" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SecretaryTechnicalOffice" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Day" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Hour" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseNewsPaperWithdrawSuccess" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouAlreadyHaveThisNewspaper" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UserNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotWithdrawBecauseItHasMoved" xml:space="preserve">
+    <value>Cannot Withdraw Because It Has Moved</value>
+  </data>
+  <data name="YouDidNotPassThisNewspaperToWithdrawIt" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NoHistoryFoundToWithdraw" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ReturnDoneSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DefenseAlreadyAddedForNewspaper" xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouCantStartWithRequestCaseStageFormRival" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ScriptNotAllowed" xml:space="preserve">
+    <value />
+  </data>
+  <data name="HtmlNotAllowed" xml:space="preserve">
+    <value />
+  </data>
+  <data name="InvalidLeadingCharacters" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PhoneHaveOnlyNumber" xml:space="preserve">
+    <value />
+  </data>
+  <data name="IdentityHaveOnlyNumber" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FileDeleteFailed" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DelaySessionDateCannotBeBeforeFirstSessionDate" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DelayExchangeMemoDateCannotBeBeforeFirstSessionDate" xml:space="preserve">
+    <value />
+  </data>
+  <data name="JudgementNameRequired" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CannotEditSessionReportBecauseThereIsASessionAfterIt" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseWeightMustBeGreaterThanZero" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AddDefensegRPCFailed1" xml:space="preserve">
+    <value />
+  </data>
+  <data name="This Transaction Have Draft Case " xml:space="preserve">
+    <value />
+  </data>
+  <data name="YouHaveToBeLegalSecretaryAndInProgress" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotAuthorizedToSeeGeneralNoteForThisCase" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Invalid memo type for deletion" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Only memos with 'Under Study' status can be deleted" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Only BOG source type memos can be deleted" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotAuthorizedToDeleteCaseGeneralNote" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UpdateSuccessfully" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CaseNotFound" xml:space="preserve">
+    <value />
+  </data>
+  <data name="IsResumtionFlow" xml:space="preserve">
+    <value />
+  </data>
+  <data name="RequiredFieldsNotFilled" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NotFoundMemo" xml:space="preserve">
+    <value />
+  </data>
+  <data name="NewspaperAlreadyApproved" xml:space="preserve">
+    <value />
+  </data>
+  <data name="MemoAlreadyApproved" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PassingMemoSuccess" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FeedbackIsEmpty" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FeedbackOnlyForSmartHistory" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UCan`tDeleteCaseDirectionHasCourtTypies" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UCan`tDeleteCourtHasCasesAndCourtAreas" xml:space="preserve">
+    <value />
+  </data>
+  <data name="UCan`tDeletelawsuitTypeHasCases" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PdfGenerationFailed" xml:space="preserve">
+    <value>Failed to generate the PDF file for the document. Please try again.</value>
+  </data>
+  <data name="NotFoundOriginalMember" xml:space="preserve">
+    <value>This user has no substitute</value>
+  </data>
+  <data name="NotFoundSubstituteMember" xml:space="preserve">
+    <value>This user has no substitute</value>
+  </data>
+  <data name="AnErrorOccurredPleaseContactSystemAdministrator" xml:space="preserve">
+    <value>هناك خطا يجب التواصل مع الادمن</value>
+  </data>
+</root>

@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.Protos.TemplateProtos";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+
+service TemplateProtoForLegalService {
+	rpc GetAllTemplateByOrgForLegal(RequestGetAllTemplateByOrgForLegal) returns (ResponseGetAllTemplateByOrgForLegal); 
+}
+
+message RequestGetAllTemplateByOrgForLegalProto
+{
+	google.protobuf.StringValue  TemplateId =2;
+	int32 TemplateType =3;
+
+}
+message RequestGetAllTemplateByOrgForLegal{
+ repeated RequestGetAllTemplateByOrgForLegalProto  templateRequest =1;
+	
+}
+message ResponseGetAllTemplateByOrgForLegal{
+	bool IsSuccess =1;
+	google.protobuf.StringValue  message =2;
+	repeated ResponseGetAllTemplateByOrgForLegalProto TemplatesData =3;
+}
+message ResponseGetAllTemplateByOrgForLegalProto{
+	 google.protobuf.StringValue  TemplateId =1;
+	 int32 RelatedCount =2;
+}
+

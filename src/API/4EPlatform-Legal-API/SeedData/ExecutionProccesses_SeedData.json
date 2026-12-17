@@ -1,0 +1,43 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "اشعار المحمكة بما يثبت رفع الدعوى",
+    "NameEn": "Notifying the court of proof that the lawsuit has been filed",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "اشعار المحمكة بان السند منقوض",
+    "NameEn": "The court was notified that the document was invalid.",
+    "IsSeed": true
+  },
+  {
+    "Id": "2527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "تقديم طلب ارشاد",
+    "NameEn": "Submitting a guidance request",
+    "IsSeed": false
+  },
+  {
+    "Id": "1507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "طلب وقف المهل",
+    "NameEn": "Request to suspend deadlines",
+    "IsSeed": true
+  },
+
+
+  {
+    "Id": "3527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "اشعار محمكة بصدور امر بوقف التفيذ",
+    "NameEn": "Court notification of the issuance of an order to stay execution",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "3527b4ad-cd15-4070-783b-08dd8887efdc",
+    "NameAr": "طلب وقف التنفيذ بسبب الغموض او اللبس ",
+    "NameEn": "Request to stay execution due to ambiguity or confusion",
+    "IsSeed": true
+
+  }
+] 

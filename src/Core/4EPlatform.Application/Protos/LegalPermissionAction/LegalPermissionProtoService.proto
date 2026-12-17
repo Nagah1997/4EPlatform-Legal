@@ -1,0 +1,19 @@
+﻿syntax = "proto3";
+option csharp_namespace = "_4eplatform.Legal.Protos";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service LegalPermissionProtoService {
+
+  rpc GetCasePermissionByCaseId(RequestCasePermissionByCaseIdProto) returns (ResponseCasePermissionByCaseIdProto); 
+}
+
+message RequestCasePermissionByCaseIdProto {
+	google.protobuf.StringValue  CaseId =1;
+	google.protobuf.StringValue  UserId =2;
+	google.protobuf.StringValue  ActionPermissionId =3;	
+}
+message ResponseCasePermissionByCaseIdProto {
+bool HasPermission = 1;
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "Id": "3a5c70eb-cbe8-4c6c-8fe7-fc2de1b23a3c",
+    "NameAr": "تأديبية",
+    "NameEn": "Disciplinary",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "41744b17-e1ba-480c-99fe-96f0f7a90e0f",
+    "NameAr": "مالية",
+    "NameEn": "Financial",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1109ad5-3664-4b91-9f61-2edc6bea3d9c",
+    "NameAr": "تجارية",
+    "NameEn": "Commercial",
+    "IsSeed": true
+  },
+  {
+    "Id": "184f13f3-ee62-40a0-b636-b726515af3cc",
+    "NameAr": "تنفيذية",
+    "NameEn": "Executive",
+    "IsSeed": true
+  }
+
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "فترة اعتراض",
+    "NameEn": "Objection Period",
+    "NumberOfDays": 30,
+    "RegulatoryDurationType": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "تبادل مذكرات",
+    "NameEn": "Exchange of Notes",
+    "NumberOfDays": 20,
+    "RegulatoryDurationType": 2,
+    "IsSeed": true
+  },
+  {
+    "Id": "2527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "الجلسة",
+    "NameEn": "Session",
+    "NumberOfDays": 3,
+    "RegulatoryDurationType": 3,
+    "IsSeed": true
+  },
+  {
+    "Id": "1507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "استلام حكم",
+    "NameEn": "Receiving a Ruling",
+    "NumberOfDays": 15,
+    "RegulatoryDurationType": 4,
+    "IsSeed": true
+  },
+  {
+    "Id": "3527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "معاودة سير",
+    "NameEn": "Resumption of the Route",
+    "NumberOfDays": 60,
+    "RegulatoryDurationType": 5,
+    "IsSeed": true
+  },
+  {
+    "Id": "4527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "مطالبة بالأداء",
+    "NameEn": "Performance Claim",
+    "NumberOfDays": 30,
+    "RegulatoryDurationType": 6,
+    "IsSeed": true
+  }
+]

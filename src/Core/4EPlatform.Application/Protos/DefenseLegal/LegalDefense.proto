@@ -1,0 +1,151 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.Proto.LegalDefense";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+	service LegalDefenceService 
+	{
+	  rpc AddNewDefence (RequestedAddDefenceMessage) returns (ResponseAddDefenceMessage);
+	  rpc GetDefencesByNewspaperId (RequestGetDefenseByNewspaperId) returns (GetDefencesByNewspaperIdResponse);
+	  rpc GetAllDefenseJudicialPhases(RequestGetAllDefenseJudicialPhases) returns (ResposneGetAllDefenseJudicialPhases);
+	  rpc GetDefenseJudicialPhasesByIds(RequestGetDefenseJudicialPhasesByIds) returns (ResposneGetDefenseJudicialPhasesByIds);
+	  rpc GetAllRelatedDefensesByDefenceId (RequestGetAllRelatedDefensesByDefenseId) returns (ResponseGetAllRelatedDefensesByDefenseId);
+	  rpc GetAllLawsuitsForDefenses (RequestGetAllLawsuitsForDefenses) returns (ResponseGetAllLawsuitsForDefenses);
+	  rpc GetDefencesByIds(RequestGetDefencesByIds) returns (GetDefencesByIdsResponse);
+	}	
+
+	message NewspapersDefenceMessage 
+	{
+		string Id = 1;	
+		string DefenceType = 2;
+		string DefenceText =3;
+		string DefenceJudicialPhaseId = 4;
+	}
+
+	message RequestedAddDefenceMessage
+	{
+	string NewspaperId = 1;
+	int32 ReferenceDefence = 2;
+	string UserID =3;
+	repeated NewspapersDefenceMessage defences = 4;
+	}
+    message ResponseAddDefenceMessage 
+	{
+	  
+	  repeated string DefenceID = 1;
+	  bool isSucces =2 ; 
+	  string Message =3 ;
+	}
+	message RequestGetDefenseByNewspaperId
+	{
+		int32 PageNumber = 1;
+		int32 PageSize = 2;
+		string NewspaperId = 3;
+		int32 ReferenceDefence = 4;
+	}
+	message GetDefencesByNewspaperIdResponse
+	{
+	  repeated NewspapersDefenceMessage defences = 1;
+	  bool isSucces =2 ; 
+	  string Message =3 ;
+	}
+	message RequestGetAllDefenseJudicialPhases
+	{
+		int32 PageNumber = 1;
+		int32 PageSize = 2;
+	}
+	message ResposneGetAllDefenseJudicialPhases
+	{
+		 bool isSucces = 1;
+		 string Message = 2;
+		 int32 PageSize = 3;
+         int32 PageIndex = 4;
+         int32 TotalPages = 5;
+         int32 TotalItems = 6;
+		 repeated DefenseJudicialPhasesMessage DefenseJudicialPhases = 7;
+	}
+	message DefenseJudicialPhasesMessage
+	{
+	 string Id = 1;
+	 string NameAr = 2;
+	 string NameEn = 3;
+	}
+	message RequestGetDefenseJudicialPhasesByIds
+	{
+	   repeated string Id = 1;
+	}
+	message ResposneGetDefenseJudicialPhasesByIds
+	{
+		 bool isSucces = 1;
+		 string Message = 2;
+		 repeated DefenseJudicialPhasesMessage DefenseJudicialPhases = 3;
+	}
+	message RequestGetAllRelatedDefensesByDefenseId
+	{
+		string DefenseId = 1;
+	    string search = 2;
+	    string FromDate = 3;
+	    string ToDate = 4;
+	    int32  CaseNewsPaperType = 5;
+		int32 PageNumber = 6;
+		int32 PageSize = 7;
+	}
+	message ResponseGetAllRelatedDefensesByDefenseId
+	{
+		 bool isSucces = 1;
+		 string Message = 2;
+		 int32 PageSize = 3;
+		 int32 PageIndex = 4;
+		 int32 TotalPages = 5;
+		 int32 TotalItems = 6;
+		 repeated RelatedDefensesMessage RelatedItems = 7;
+	}
+	message RelatedDefensesMessage
+	{
+		string Id = 1;
+		string Title = 2;
+		string CaseNumber = 3;
+		string PleadingStageId = 4;
+		string PleadingStageAr = 5;
+		string PleadingStageEn = 6;
+		int32 CaseNewsPaperType = 7;
+		string CaseNewsPaperName = 8;
+		string CreatedDate = 9;
+	}
+	message RequestGetAllLawsuitsForDefenses
+	{
+		repeated  string DefenseIds = 1;		
+	}
+	message ResponseGetAllLawsuitsForDefenses
+	{
+		 bool isSucces = 1;
+		 string Message = 2;
+		 repeated LawsuitForDefenseMessage LawsuitForDefenseMessages = 3;
+	}
+	message LawsuitForDefenseMessage
+	{
+		string DefenseId = 1;
+		string Id = 2;
+		string LawsuitNameAr = 3;	
+		string LawsuitNameEn = 4;
+	}
+
+	message RequestGetDefencesByIds
+	{
+
+		repeated string Ids = 1;
+		 int32 PageSize = 2;
+		 int32 PageIndex = 3;
+	}
+	message GetDefencesByIdsResponse
+	{
+		 bool isSucces = 1;
+		 string Message = 2;
+		  int32 PageSize = 3;
+		 int32 PageIndex = 4;
+		 int32 TotalPages = 5;
+		 int32 TotalItems = 6;
+		 repeated NewspapersDefenceMessage defences = 7;
+	}
+

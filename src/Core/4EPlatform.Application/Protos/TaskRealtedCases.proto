@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.Protos.TransactionTaskProto";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service TaskRealtedCasesrotoService {
+
+
+ rpc GetCasesByIds (GetCasesByIdsRequest) returns (GetCasesByIdsResponse);
+	
+  
+}
+
+message GetCasesByIdsRequest
+{
+	 repeated google.protobuf.StringValue CaseIds=1;
+}
+
+message GetCasesByIdsResponse
+{
+	 repeated CaseProtoModel CaseProtoModel=1;
+}
+
+message CaseProtoModel
+{
+
+	  google.protobuf.StringValue CaseName=1;
+	  google.protobuf.StringValue LawsuitDescription=2;
+	  google.protobuf.StringValue Code=3;
+	   google.protobuf.StringValue CreatedBy=4;
+	  repeated  google.protobuf.StringValue UserIds=5;
+	
+}

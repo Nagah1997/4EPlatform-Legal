@@ -1,0 +1,80 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.Protos.TemplateProtos";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+
+service TemplateServerService {
+
+  	rpc GetDepartmentDataByIDS(RequestGetDepartmentDataByIDS) returns (ResponseGetDepartmentDataByIDS);
+
+}
+
+message RequestGetDepartmentDataByIDS
+{
+   repeated google.protobuf.StringValue  DepartmentsIds =1;
+   repeated google.protobuf.StringValue  FieldIds =2;
+   repeated google.protobuf.StringValue  OptionIds =3;
+}
+message ResponseGetDepartmentDataByIDS
+{
+	repeated DepartmentData Departments = 1;
+    repeated FieldsData Fields = 2;
+    repeated OptionsData Options = 3;
+
+}
+message DepartmentData
+{
+    google.protobuf.StringValue Id = 1;
+    google.protobuf.StringValue Name = 2;
+    google.protobuf.StringValue Description = 3;
+
+    bool IsExpandable = 4;
+    bool IsDefaultFoldable = 5;
+
+    google.protobuf.StringValue TemplateId = 6;
+    int32 FieldsLocation = 7;
+
+}
+message FieldsData
+{
+    google.protobuf.StringValue Id = 1;
+    google.protobuf.StringValue TemplateDepartmentId = 2;
+
+    int32 FieldsType = 3;
+
+    google.protobuf.StringValue Name = 4;
+    google.protobuf.StringValue Placeholder = 5;
+
+    bool IsRequired = 6;
+
+    int32 TextType = 7;
+
+    int32 MinLength = 8;
+    int32 MaxLength = 9;
+
+    google.protobuf.StringValue MessageError = 10;
+
+    int32 DateTimeType = 11;
+    int32 DocumentType = 12;
+
+    int32 FileSize = 13;
+    int32 MaxHeight = 14;
+    int32 MaxWidth = 15;
+    int32 ImageType = 16;
+
+}
+message OptionsData
+{
+    google.protobuf.StringValue Id = 1;
+    google.protobuf.StringValue TemplateDepartmentFieldId = 2;
+
+    google.protobuf.StringValue Value = 3;
+
+    int32 OptionType = 4;
+
+}
+
+

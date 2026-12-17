@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "طلب",
+    "NameEn": "Request",
+    "IsSeed": true,
+    "IsHaveSession": false,
+    "PleadingStatus": 3,
+    "ExecutionStatus": 3,
+    "LkCaseStatusType": 1
+  },
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "منظورة",
+    "NameEn": "Perspective",
+    "IsSeed": true,
+    "IsHaveSession": true,
+    "PleadingStatus": 5,
+    "ExecutionStatus": 5,
+    "LkCaseStatusType": 2
+  }
+] 

@@ -1,0 +1,17 @@
+﻿namespace _4EPlatform.Application.Features.CaseNewspaperFeature.DTO.NewsPaper
+{
+    public class CaseNewsPaperAttachmentDto
+    {
+        public Guid Id { get; set; }
+        public string? FileName { get; set; }
+        public string? Name { get; set; }
+        public string FileUrl { get; set; }
+        public Guid? LkAttachmentTypeId { get; set; }
+        public string? Description { get; set; }
+        public string? Note { get; set; }
+        public Guid? LkSecretLevelId { get; set; }
+        public string? SecretlevelName { get; set; }
+
+
+    }
+}

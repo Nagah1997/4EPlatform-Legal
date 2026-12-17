@@ -1,0 +1,61 @@
+﻿using _4EPlatform.Application.Features.LookUps.CourtAreas.Validation;
+using _4EPlatform.Domain.Models.LookUps;
+
+namespace _4EPlatform.Application.Features.LookUps.CourtAreas.Command.Update
+{
+    public class UpdateCourtAreaHandler : IRequestHandler<UpdateCourtAreaCommand, Result<UpdateCourtAreaResponse>>
+    {
+        private readonly IUnitOfWork _unitOfWork;
+        private readonly IStringLocalizer<SharedResource> _sharedLocalizer;
+        private readonly IMapper _mapper;
+
+
+        public UpdateCourtAreaHandler(IUnitOfWork unitOfWork, IStringLocalizer<SharedResource> sharedLocalizer, IMapper mapper)
+        {
+            _unitOfWork = unitOfWork;
+            _sharedLocalizer = sharedLocalizer;
+            _mapper = mapper;
+        }
+        /// <summary>
+        /// Handles updating an existing CourtArea entity.
+        /// 
+        /// Steps:
+        /// 1. Validates the incoming request using UpdateCourtAreaValidation.
+        /// 2. Retrieves the CourtArea entity by Id ensuring it is not marked as Deleted.
+        /// 3. Returns NotFound if the entity does not exist.
+        /// 4. Maps the updated data from the request DTO to the existing entity.
+        /// 5. Updates the entity in the database using the repository.
+        /// 6. Saves changes and commits the transaction.
+        /// 7. Returns a successful result with a confirmation message.
+        /// </summary>
+        public async Task<Result<UpdateCourtAreaResponse>> Handle(UpdateCourtAreaCommand request, CancellationToken cancellationToken)
+        {
+
+            // Validate
+            var validator = new UpdateCourtAreaValidation(_unitOfWork, _sharedLocalizer);
+            var validation = validator.Validate(request);
+            if (!validation.IsValid)
+                return Result.Error(new ErrorList(validation.Errors.Select(e => e.ErrorMessage).ToList()));
+            var entityToUpdate = _unitOfWork.Repository<CourtArea>().GetAllAsNoTracking(x => x.Id == request.Id && x.State != State.Deleted).FirstOrDefault();
+
+            if (entityToUpdate == null)
+            {
+                return Result<UpdateCourtAreaResponse>.Error(
+                _sharedLocalizer["NotFound"]);
+            }
+
+            var entityMapp = _mapper.Map(request.dto, entityToUpdate);
+
+            await _unitOfWork.Repository<CourtArea>().UpdateAsync(entityMapp);
+            _unitOfWork.SaveChanges();
+            _unitOfWork.Commit();
+            return Result<UpdateCourtAreaResponse>.Success(
+                    new UpdateCourtAreaResponse(),
+                    _sharedLocalizer["UpdateSuccessfully"]);
+        }
+
+    }
+
+}
+
+

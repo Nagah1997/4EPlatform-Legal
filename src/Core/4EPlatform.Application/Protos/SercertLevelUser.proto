@@ -1,0 +1,25 @@
+syntax = "proto3";
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+option csharp_namespace = "SercertLevelUser.UserManagement.Protos";
+
+
+service SercertLevelUserProto {
+
+  rpc GetSercertLevelUsersByIds(GetSercertLevelUsersByIdsRequset) returns (GetSercertLevelUsersByIdsResponse);
+}
+message GetSercertLevelUsersByIdsRequset {
+  repeated string UserIds = 1;
+}
+
+message GetSercertLevelUsersByIdsResponse {
+  repeated	GetSercertLevelUsersByIdsDto Users=1; 
+}
+message GetSercertLevelUsersByIdsDto {
+	google.protobuf.StringValue UserId = 1;
+	google.protobuf.StringValue UserName = 2;
+	google.protobuf.StringValue ImageUrl = 3;
+	google.protobuf.StringValue Email = 4;
+	google.protobuf.StringValue FullName = 5;
+	google.protobuf.StringValue SercertLevelId = 6;
+}

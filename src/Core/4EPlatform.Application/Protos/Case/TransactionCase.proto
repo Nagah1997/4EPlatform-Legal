@@ -1,0 +1,234 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.Protos.TransactionCaseProto";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service TransactionCaseProtoService {
+  rpc AddTransactionCase (AddTransactionCaseRequest) returns (AddTransactionCaseResponse);
+  rpc GetTransactionRelated (GetTransactionRelatedRequest) returns (GetTransactionRelatedResponse);
+  rpc UpdateTransactionCaseStatus (UpdateTransactionCaseStatusRequest) returns (UpdateTransactionCaseStatusResponse);
+  rpc GetTransactionCaseById (GetTransactionCaseByIdRequest) returns (GetTransactionCaseByIdResponse);
+  rpc GetProcessorsAndConnectionsInCase (GetProcessorsAndConnectionsInCaseRequest) returns (GetProcessorsAndConnectionsInCaseResponse);
+  rpc AddTransactionRelated (AddTransactionRelatedRequest) returns (AddTransactionRelatedResponse);
+   rpc GetCasesByIds (GetCasesByIdsdRequest) returns (GetCasesByIdsResponse);
+
+   rpc GetTransactionByTransactionID (GetTransactionByTransactionIDRequest) returns (GetTransactionByTransactionIDResponse);
+
+}
+message GetProcessorsAndConnectionsInCaseRequest {
+ 	repeated GetProcessorsAndConnectionsInCaseList GetProcessorsAndConnectionsInCaseList = 1 ;
+
+}
+
+message GetProcessorsAndConnectionsInCaseList {
+    google.protobuf.StringValue ReferenceId = 1;
+	google.protobuf.StringValue TransactionsId = 2;
+	google.protobuf.Int32Value Reference = 3;
+	google.protobuf.StringValue RelatedId = 4;
+ 
+
+}
+
+message GetProcessorsAndConnectionsInCaseResponse {
+	google.protobuf.BoolValue IsSuccess = 1;
+	google.protobuf.StringValue Message = 2;
+	repeated GetProcessorsAndConnectionsResponseInCaseList GetProcessorsAndConnectionsResponseInCaseList = 3 ;
+
+}
+message GetProcessorsAndConnectionsResponseInCaseList {
+	google.protobuf.StringValue Id = 1;
+  google.protobuf.StringValue TracsactionNumber = 2;
+  google.protobuf.StringValue TransactionId = 3;
+  google.protobuf.StringValue Code = 4;
+  google.protobuf.StringValue LawsuitTypeAr = 5;
+  google.protobuf.StringValue LawsuitTypeEn = 6;
+  google.protobuf.Int32Value CaseStatus = 7;
+  google.protobuf.Int32Value CaseResult = 8;
+  google.protobuf.StringValue ReferenceId = 9;
+  google.protobuf.StringValue OwnerId = 10;
+  google.protobuf.StringValue createdOn = 11;
+  google.protobuf.StringValue note = 12;
+  repeated ProcessorsAndConnectionsInCaseAttachmentDto attachments = 13;
+	google.protobuf.StringValue RelatedId = 14;
+	google.protobuf.StringValue LawsuitDate = 15;
+	 CompletionAttachment CompletionAttachment = 16;
+   FollowUpAttachment FollowUpAttachment = 17;
+
+}
+
+message CompletionAttachment {
+	repeated CompletionAttachmentGroup groups = 1;
+}
+message CompletionAttachmentGroup {
+  google.protobuf.StringValue note = 1;
+  repeated ProcessorsAndConnectionsInCaseAttachmentDto attachments = 2;
+}
+
+message FollowUpAttachment {
+ repeated FollowUpAttachmentGroup FollowUpAttachmentGroup = 1 ;
+
+}
+
+message FollowUpAttachmentGroup {
+  google.protobuf.StringValue note = 1;
+  repeated ProcessorsAndConnectionsInCaseAttachmentDto attachments = 2;
+}
+
+message ProcessorsAndConnectionsInCaseAttachmentDto {
+  google.protobuf.StringValue lKSecretLevelId = 1;
+  google.protobuf.StringValue lKAttachmentTypeId = 2;
+  google.protobuf.StringValue note = 3;
+  google.protobuf.StringValue descreption = 4;
+  google.protobuf.StringValue path = 5;
+  google.protobuf.StringValue fileName = 6;
+  google.protobuf.StringValue name = 7;
+  google.protobuf.Int32Value attachmentType = 8;
+  google.protobuf.Int32Value urlType = 9;
+  google.protobuf.StringValue Id = 10;
+    google.protobuf.StringValue CreatOn = 11;
+
+}
+
+
+message AddTransactionCaseResponse
+{
+	google.protobuf.StringValue message=1;
+	bool IsSuccess=2;
+}
+message AddTransactionCaseRequest
+{
+	google.protobuf.StringValue ReferenceId=1;
+	google.protobuf.StringValue TransactionId=2;
+	int32 TransactionRelatedStatus=3;
+}
+
+message GetTransactionRelatedRequest
+{
+	int32 Reference=1;
+	google.protobuf.StringValue ReferenceId =2;
+}
+message GetTransactionRelatedResponse
+{
+	google.protobuf.StringValue TransactionRelatedId =1;
+	google.protobuf.StringValue TransactionsId =2;
+	int32 TransactionRelatedStatus =3;
+	int32 Reference =4;
+	google.protobuf.StringValue ReferenceId =5;
+	google.protobuf.StringValue Note =6;
+	google.protobuf.StringValue CreatedOn =7;
+}
+
+
+message UpdateTransactionCaseStatusRequest 
+{
+	google.protobuf.StringValue CaseId=1;
+	google.protobuf.StringValue TransactionId=2;
+	int32 TransactionRelatedStatus=3;
+}
+message UpdateTransactionCaseStatusResponse
+{
+	google.protobuf.StringValue message=1;
+	bool IsSuccess=2;
+}
+message GetTransactionCaseByIdRequest
+{
+	google.protobuf.StringValue CaseId=1;
+}
+message GetTransactionCaseByIdResponse
+{
+	TransactionCaseProto TransactionCaseProto =1;
+}
+message TransactionCaseProto {
+  google.protobuf.StringValue id = 1;
+  google.protobuf.StringValue caseName = 2;
+  google.protobuf.StringValue summaryOfTheLawsuit = 3;
+  google.protobuf.StringValue lawsuitDescription = 4;
+
+  google.protobuf.StringValue lkSecertLevelId = 5;
+
+  google.protobuf.StringValue attribution =6;
+  google.protobuf.StringValue tracsactionNumber = 7;
+  google.protobuf.StringValue transactionId = 8;
+
+  google.protobuf.StringValue lkPleadingStageId = 9;
+  google.protobuf.StringValue lkPleadingStageNameAr = 10;
+  google.protobuf.StringValue lkPleadingStageNameEn = 11;
+
+  google.protobuf.StringValue lkCaseStatusId = 12;
+  google.protobuf.StringValue lkCaseStatusNameAr = 13;
+  google.protobuf.StringValue lkCaseStatusNameEn = 14;
+
+  int32 exectionDocument = 15;
+  google.protobuf.StringValue judgmentNumber = 16;
+
+  repeated TransactionCaseAttachmentProto transactionAttachments = 17;
+  repeated TransactionCaseAttachmentProto extraAttachments = 18;
+    google.protobuf.StringValue Code = 19;
+}
+
+message TransactionCaseAttachmentProto {
+  google.protobuf.StringValue fileUrl = 1;
+  google.protobuf.StringValue fileName = 2;
+  google.protobuf.StringValue name = 3;
+
+  google.protobuf.StringValue lkAttachmentTypeId = 4;
+
+  google.protobuf.StringValue description = 5;
+  google.protobuf.StringValue note = 6;
+
+  google.protobuf.StringValue lkSecretLevelId = 7;
+  int32 UrlType = 8;
+    google.protobuf.StringValue Id = 9;
+}
+message TransactionRelatedFile {
+  google.protobuf.StringValue lk_secret_level_id = 1;
+  google.protobuf.StringValue note = 2;
+  google.protobuf.StringValue descreption = 3;
+  google.protobuf.StringValue name = 4;
+  google.protobuf.StringValue file_name = 5;
+  google.protobuf.StringValue path = 6;
+  google.protobuf.StringValue lk_attachment_type_id = 7; // empty string when null
+  bool IsMain= 8;
+}
+
+message AddTransactionRelatedRequest {
+  google.protobuf.StringValue transactions_id = 1;
+  google.protobuf.StringValue noteRefel = 2;
+  repeated TransactionRelatedFile files = 3;
+  int32 Reference = 4;
+}
+
+message AddTransactionRelatedResponse {
+  bool success = 1;
+  google.protobuf.StringValue message = 2;
+}
+
+message GetCasesByIdsdRequest
+{
+	repeated google.protobuf.StringValue caseIds = 1;
+}
+message GetCasesByIdsResponse
+{
+	repeated CaseProtoModel Cases = 1;
+}
+message CaseProtoModel {
+	google.protobuf.StringValue id = 1;
+   google.protobuf.StringValue caseName = 2;
+    google.protobuf.StringValue Code = 3;
+
+}
+
+message GetTransactionByTransactionIDRequest {
+	   google.protobuf.StringValue TransactionID = 1  ;
+   }
+message GetTransactionByTransactionIDResponse {
+		google.protobuf.StringValue LK_SubjectNatureId = 1	;
+		google.protobuf.StringValue LK_SubjectNatureCode = 2 ;
+		google.protobuf.StringValue LK_SubjectNatureAr = 3	;
+		google.protobuf.StringValue LK_SubjectNatureEn = 4	;
+		google.protobuf.StringValue message = 5	;
+   }
+
+

@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.LegalRole.Grpc";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+package LegalRole;
+
+service LegalRoleProtoServices {
+  rpc GetUserLegalRole (GetUserLegalRoleRequest) returns (GetUserLegalRoleResponse);
+  rpc GetLegalForShares(RequestLegalForShares) returns (ResponseGetLegalForShares);
+}
+
+message GetUserLegalRoleRequest {
+  string Case_id = 1; 
+  string user_id = 2;
+}
+
+message GetUserLegalRoleResponse {
+  bool is_success = 1;     
+  string message = 2;  
+  
+  bool is_enrolled = 3;     
+  LegalUserRole current_user_role = 4;
+  
+  optional string study_supervisor_id = 5;
+  optional string study_head_of_office_id = 6;
+}
+
+
+enum LegalUserRole {
+  Unspecified = 0;
+  TechnicalOffice = 7;
+  SecretaryTechnicalOffice = 9;
+  LegalSupervisor = 10;
+  LegalStudy = 11;
+  Legalparticipant = 12;
+  LegalCertified = 13;
+  LegalRepresntor = 14;
+}
+message RequestLegalForShares{
+	repeated google.protobuf.StringValue  LegalIds =1;
+
+}
+message ResponseGetLegalForShares{
+	repeated LegalForShares  Legals =1;
+}
+message LegalForShares{
+	google.protobuf.StringValue  Id =1;
+	google.protobuf.StringValue  TransactionNumber =2;
+	google.protobuf.StringValue  Code = 3;
+	google.protobuf.StringValue  CaseName = 4;
+	google.protobuf.Int32Value  PleadingType = 5;
+	google.protobuf.StringValue  LKSecertLevelId = 6;
+
+}

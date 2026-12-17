@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform_studies_Aggregator.Protos.StudyCategories";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+
+service StudyCategoryProtoSevice
+{
+	 rpc GetCategoriesById (RequestGetStudyCategoriesByIdsProto) returns (ResponseGetStudyCategoriesByIdsProto);
+}
+message RequestGetStudyCategoriesByIdsProto{
+        repeated google.protobuf.StringValue  Ids =1;
+}
+message ResponseGetStudyCategoriesByIdsProto{
+     repeated  StudyCategoriesDataProto  StudyCategories = 1;
+
+}
+
+message StudyCategoriesDataProto {
+
+    google.protobuf.StringValue  Id =1;
+	google.protobuf.StringValue  NameAr =2;
+	google.protobuf.StringValue  NameEn =3;
+	repeated int32  ClassificationsTypes =4;
+	repeated StudyCategoriesDataProto StudyCategory =5;
+}

@@ -1,0 +1,24 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "CheckDeleteFileGrpc";
+
+service CheckDeleteFiles { rpc ValidateDeleteFiles (CheckDeleteFilesRequest)returns (CheckDeleteFilesResponse);}
+
+message	DeleteFileRequest {
+	  string RefranceID = 1;
+	  string DocumentID = 2;
+}
+
+
+message CheckDeleteFilesRequest {
+  repeated DeleteFileRequest requests = 1;
+}
+
+message DeleteFileResult {
+  string id = 1;
+  bool canDelete = 2;
+}
+
+message CheckDeleteFilesResponse {
+	repeated DeleteFileResult results = 1;
+}  

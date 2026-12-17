@@ -1,0 +1,63 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.Proto";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+
+service OpeningKeysProtoServies {
+	rpc GetOpeningKeysDataByIds(RequestGetOpeningKeysDataByIdsProto) returns (ResponseGetOpeningKeysDataByIdsProto);
+    rpc IsCategoryUsed (IslegalCategoryUsedRequestProto) returns (IslegalCategoryUsedResponseProto);
+    rpc IsOpeningKeyUsed (IsLegalOpeningKeyUsedRequestProto) returns (IsLegalOpeningKeyUsedResponseProto);
+
+    rpc GetOrCreateOpeningKeys(GetOrCreateOpeningKeysRequest)returns (GetOrCreateOpeningKeysResponse);
+
+}
+message IslegalCategoryUsedRequestProto{
+         google.protobuf.StringValue  Id =1;
+}
+message IslegalCategoryUsedResponseProto{
+       bool  StudyCategories = 1;
+
+}
+
+message RequestGetOpeningKeysDataByIdsProto{
+        repeated google.protobuf.StringValue  Ids =1;
+}
+message ResponseGetOpeningKeysDataByIdsProto{
+     repeated  OpeningKeyFileDataProto  OpeningKeysFileData = 1;
+
+}
+
+message OpeningKeyDataProto {
+    google.protobuf.StringValue Id = 1;
+    google.protobuf.StringValue Name = 2;
+    repeated int32 ClassificationsType = 3;
+}
+message OpeningKeyFileDataProto {
+    google.protobuf.StringValue Id = 1;
+     google.protobuf.StringValue Name = 2;
+     repeated  OpeningKeyDataProto  OpeningKeys = 3;
+}
+
+message IsLegalOpeningKeyUsedRequestProto{
+         google.protobuf.StringValue  Id =1;
+}
+message IsLegalOpeningKeyUsedResponseProto{
+       bool  IsUsed = 1;
+}
+
+
+message GetOrCreateOpeningKeysRequest {
+    repeated google.protobuf.StringValue OpeningKeysNames = 1;
+}
+
+message GetOrCreateOpeningKeysResponse {
+    repeated OpeningKeyData OpeningKeys = 1;
+}
+
+message OpeningKeyData {
+    google.protobuf.StringValue Id = 1;
+    google.protobuf.StringValue Name = 2;
+}

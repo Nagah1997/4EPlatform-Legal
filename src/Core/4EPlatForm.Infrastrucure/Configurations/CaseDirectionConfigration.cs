@@ -1,0 +1,10 @@
+using _4EPlatform.Domain.Models.LookUps;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+
+namespace _4EPlatForm.Infrastrucure.Configurations
+{
+    public class CaseDirectionConfigration : GenricConfigration<CaseDirection, Guid>
+    {
+    }
+}

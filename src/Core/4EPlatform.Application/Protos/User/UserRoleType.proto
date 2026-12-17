@@ -1,0 +1,45 @@
+syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform_studies_Aggregator.Protos.Users";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service UserRoleTypeService {
+
+  rpc GetUsersByRoleType (UserRoleTypeRequest) returns (UserRoleTypeResponse);
+  rpc GetUserSecretLevelByIds (RequestUsersById) returns (ResponseGetUserSecretLevelById);
+  
+}
+message UserRoleTypeRequest {
+  string RoleType = 1;
+}
+
+
+message UserRoleTypeResponse {
+	repeated UserByRoleTypeDto Users = 1;
+}
+
+message UserByRoleTypeDto {
+	string FirstName=1 ; 
+	string SecondName=2;
+	string ThirdName=3; 
+	string FourthName=4; 
+	string ImageUrl=5;
+	string UserId = 6;
+	string Email = 7;
+	string UserName = 8;
+	string SercertLevelId = 9;
+}
+
+message RequestUsersById{
+  repeated string userId = 1;
+}
+
+message ResponseGetUserSecretLevelById{
+	repeated repeatedResponseSecretLevelId UserSecretLevels = 1;
+}
+message repeatedResponseSecretLevelId{
+	string userId = 1;
+	google.protobuf.StringValue SecretLevels = 2;
+}

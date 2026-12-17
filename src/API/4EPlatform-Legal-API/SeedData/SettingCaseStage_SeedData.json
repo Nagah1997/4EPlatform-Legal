@@ -1,0 +1,83 @@
+[
+  {
+    "Id": "e7e72a7c-01c2-45a2-b2aa-c9eba845cb8e",
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "0407b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToPleadingStageId": "4427b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+
+
+  },
+  {
+    "Id": "e270206b-6532-40f3-8a3f-cc328cc1a4af",
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "3407b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToPleadingStageId": "5407b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a571bf39-c655-480b-bdee-684e0671ac73",
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "1417b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToPleadingStageId": "6427b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+
+  },
+
+
+
+  {
+    "Id": "5f3051f0-9dd4-4005-a949-70a3bf45fc04",
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "3407b4ad-cd15-4069-783b-08dd8777efdc",
+    "ToPleadingStageId": "7407b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+
+  },
+
+  //طلب التماس----ابتدائية التماس
+
+  {
+    "Id": "0dd0124c-a406-48b7-ace7-9a4e4380da03",
+
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "9409b4ad-cd15-4069-813b-08dd8887efdc",
+    "ToPleadingStageId": "4457b4ad-cd15-4069-783b-01dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+
+
+  },
+  //    طلب  تغيير حكم-- ابتدائية تغيير حكم---- 
+  {
+    "Id": "dcf2dd9e-b057-4d1d-b3f0-6520938f7546",
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "9409b4ad-cd15-4069-553b-08dd8887efdc",
+    "ToPleadingStageId": "3423b4ad-cd15-4069-783b-03dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+  },
+  //طلب تفسير حكم----ابتدائية تفسير حكم
+  {
+    "Id": "9ce15894-a364-4581-936c-b1ae5ee061a2",
+    "FormCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "ToCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "FormPleadingStageId": "9409b4ad-cd15-4069-443b-08dd8887efdc",
+    "ToPleadingStageId": "4414b4ad-cd15-4069-783b-04dd8887efdc",
+    "IsNewsPaperSatuts": true,
+    "IsSeed": true
+
+  }
+
+]

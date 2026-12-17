@@ -1,0 +1,130 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>_4EPlatform.Application</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- Cairo fonts used by the in-process HTML-to-PDF helper (copied on Build and Publish) -->
+  <ItemGroup>
+    <Content Include="Fonts\*.ttf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Features\ExternalFeatures\**" />
+    <Compile Remove="Features\NewsPapers\**" />
+    <EmbeddedResource Remove="Features\ExternalFeatures\**" />
+    <EmbeddedResource Remove="Features\NewsPapers\**" />
+    <None Remove="Features\CaseFeatures\**" />
+    <None Remove="Features\ExternalFeatures\**" />
+    <None Remove="Features\NewsPapers\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Protos\Case\TransactionCase.proto" />
+    <None Remove="Protos\CheckDeleteFile.proto" />
+    <None Remove="Protos\LegalPermissionAction\LegalPermissionActionProto.proto" />
+    <None Remove="Protos\LookUp\LookUp.proto" />
+    <None Remove="Protos\Masharakat\LegalRole.proto" />
+    <None Remove="Protos\OpeningKey\OpeningKeys.proto" />
+    <None Remove="Protos\OrgMember\OrgMembersProto.proto" />
+    <None Remove="Protos\ReceivedNotification.proto" />
+    <None Remove="Protos\SercertLevelUser.proto" />
+    <None Remove="Protos\StudyCategories\StudyCategory.proto" />
+    <None Remove="Protos\User\UserProto.proto" />
+    <None Remove="Protos\User\UserRoleType.proto" />
+    <None Remove="Protos\User\Vacations.proto" />
+    <None Remove="Protos\DefenseLegal\LegalDefense.proto" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Protobuf Include="Protos\CheckDeleteFile.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LegalPermissionAction\LegalPermissionProtoService.proto" GrpcServices="Server" />
+    <Protobuf Include="Protos\TaskRealtedCases.proto" GrpcServices="Server" />
+	  <Protobuf Include="Protos\TemplateProto\TemplateServerService.proto" GrpcServices="Client" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Protobuf Include="Protos\TemplateProto\TemplateForLegal.proto" GrpcServices="Server" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ardalis.Result.AspNetCore" Version="10.1.0" />
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="FluentValidation" Version="12.0.0" />
+    <PackageReference Include="Grpc.AspNetCore" Version="2.71.0" />
+    <PackageReference Include="Grpc.Core.Api" Version="2.71.0" />
+    <PackageReference Include="Hangfire.Core" Version="1.8.25" />
+    <PackageReference Include="Hangfire.SqlServer" Version="1.8.25" />
+    <PackageReference Include="IdentityModel" Version="4.4.0" />
+    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="8.1.11" />
+    <PackageReference Include="MediatR" Version="12.0.1" />
+    <PackageReference Include="PuppeteerSharp" Version="20.2.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Protobuf Include="Protos\Case\TransactionCase.proto" />
+    <Protobuf Include="Protos\LegalPermissionAction\LegalPermissionActionProto.proto" />
+    <Protobuf Include="Protos\LookUp\LookUp.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\Masharakat\LegalRole.proto" GrpcServices="Server" />
+    <Protobuf Include="Protos\OrgMember\OrgMembersProto.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\ReceivedNotification.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\SercertLevelUser.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\StudyCategories\StudyCategory.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\User\UserProto.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\OpeningKey\OpeningKeys.proto" GrpcServices="Both" />
+    <Protobuf Include="Protos\StudyCategories\StudyCategory.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\User\UserRoleType.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\User\Vacations.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\DefenseLegal\LegalDefense.proto" GrpcServices="Both" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\4EPlatform.Domain\4EPlatform.Domain.csproj" />
+    <ProjectReference Include="..\4EPlatForm.Infrastrucure\4EPlatForm.Infrastrucure.csproj" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+	  <ProjectReference Include="..\4EPlatform.Domain\4EPlatform.Domain.csproj" />
+    <ProjectReference Include="..\4EPlatForm.Infrastrucure\4EPlatForm.Infrastrucure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\4EPlatform.Domain\4EPlatform.Domain.csproj" />
+    <ProjectReference Include="..\4EPlatForm.Infrastrucure\4EPlatForm.Infrastrucure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\CaseNewspaperDefenseFeature\Command\AddNewDefence\" />
+    <Folder Include="Features\CaseNewsPaperFeature\Query\GrtDepartmentData\" />
+    <Folder Include="Features\NewsPaper\Command\NewFolder\" />
+    <Folder Include="Features\NotClaimed\DTO\" />
+    <Folder Include="Protos\VacationsProto\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="MicroBlocks.App">
+      <HintPath>..\..\..\..\..\..\Downloads\MicroBlocks.App.dll</HintPath>
+    </Reference>
+    <Reference Include="MicroBlocks.App">
+      <HintPath>..\4EPlatform.Domain\MicroBlocks\MicroBlocks.App (1).dll</HintPath>
+    </Reference>
+    <Reference Include="_4EPlatform.Validation">
+      <HintPath>..\4EPlatform.Domain\CustomValidationInjection\_4EPlatform.Validation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Protos\OpeningKey\OpeningKeys %281%29.proto">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

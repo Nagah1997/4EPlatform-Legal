@@ -1,0 +1,155 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "_4EPlatform.Application.LookupsProto.Protos";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+service LookUpsService {
+
+  rpc GetListOfLKStudyDirction (RequestedLookUpList) returns (ResponseLookUpList);
+  rpc GetListOfLkUpdateDocumentRequests(RequestedLookUpList) returns (ResponseLookUpList);
+  rpc GetListOfSecretLevel (RequestedLookUpList) returns (ResponseLookUpSecertLevelList);
+  rpc GetAllSecretLevel (RequestedLookUpAll) returns (ResponseLookUpSecertLevelList);
+   rpc GetAllIdentityType (RequestedLookUpAll) returns (ResponseLookUpIdentityTypeList);
+    rpc GetAllLookups (RequestedLookUpsLists) returns (ResponseGetAllLookUps);
+
+  
+  rpc GetListOfLKTransactionLevel (RequestedLookUpList) returns (ResponseLookUpList);
+  rpc GetListOfLKTransactionType (RequestedLookUpList) returns (ResponseLookUpList);
+
+  rpc GetListOfLKStudyFilterColumnsType (RequestedLookUpList) returns (ResponseLookUpList);
+  rpc GetListOfLKStudyType (RequestedLookUpList) returns (ResponseLookUpList);
+  rpc GetListOfLKProject(RequestedLookUpList) returns (ResponseProjectList);
+  rpc GetListOfOpeningKey(RequestedLookUpList) returns (ResponseLookUpList);
+  rpc GetListTeamMemberType(RequestedLookUpList) returns (ResponseLookUpList);
+
+    rpc GetListLkAttachmentType (RequestedLookUpList) returns (ResponseLookUpList);
+    rpc GetDefaultUser (RequestedGetDefaultUser) returns (ResponseGetDefaultUser);
+	
+	rpc CheckWeightLkSecret(RequestCheckWeightLkSecret) returns (ResponseCheckWeightLkSecret);
+  rpc GetListLKSecretUpToLoggin(RequestGetListLKSecretUpToLoggin) returns (ResponseGetListLKSecretUpToLoggin);
+
+}
+  message RequestedLookUpList
+{
+	repeated string LookUpId = 1;
+}
+  message RequestedLookUpAll
+{
+	
+}
+message RequestedLookUpsLists
+{
+	repeated google.protobuf.StringValue LKStudyDirctionId=1;
+	repeated google.protobuf.StringValue LKTransactionLevelId=2;
+	repeated google.protobuf.StringValue LKTransactionTypeId=3;
+	repeated google.protobuf.StringValue LKSecretLevellId=4;
+	repeated google.protobuf.StringValue LKProjectId=5;
+	repeated google.protobuf.StringValue LKattachmentTypeId=6;
+	repeated google.protobuf.StringValue LKStudyFilterColumnTypeId=7;
+}
+
+
+message ResponseLookUpList
+{
+	repeated ResponseGetLookUpById LookUpData = 1;
+}
+
+
+message ResponseGetAllLookUps {
+	repeated ResponseGetLookUpById LKStudyDirctionData = 1;
+	repeated ResponseGetLookUpTransctionLevelById LKTransactionLevel = 2;
+	repeated ResponseGetLookUpById LKTransactionTypeData = 3;
+	repeated ResponseGetLookUpSecertLevelById SecertLevelData = 4;
+	repeated ResponseGetLookUpProjectById ProjectData = 5;
+	repeated ResponseGetLookUpById attachmentTypeData = 6;
+	repeated ResponseGetLookUpById LKStudyFilterColumnTypeData = 7;
+}
+
+message ResponseGetLookUpTransctionLevelById {
+	google.protobuf.StringValue Id=1 ; 
+	google.protobuf.StringValue NameAr=2;
+	google.protobuf.StringValue NameEn=3; 
+	google.protobuf.StringValue NumberOfHours=4;
+   bool IsSeed=5; 
+
+}
+message ResponseGetLookUpById {
+	string Id=1 ; 
+	string NameAr=2;
+	string NameEn=3; 
+	bool IsSeed=4; 
+}
+
+
+message ResponseProjectList
+{
+	repeated ResponseGetLookUpProjectById LookUpData = 1;
+}
+message ResponseLookUpIdentityTypeList
+{
+	repeated ResponseGetLookUpById LookUpData = 1;
+}
+
+
+message ResponseGetLookUpProjectById {
+	string Id=1 ; 
+	string TitleAr=2;
+	string TitleEn=3; 
+	bool IsSeed=4; 
+	string DescriptionAr=5; 
+	string DescriptionEn=6; 
+}
+
+message ResponseLookUpSecertLevelList
+{
+	repeated ResponseGetLookUpSecertLevelById LookUpData = 1;
+}
+
+message ResponseGetLookUpSecertLevelById {
+	string Id=1 ; 
+    string NameAr=2;
+	string NameEn=3;  
+	bool IsSeed=4; 
+	int32 index=5;
+}
+
+
+  message RequestedGetDefaultUser
+{
+	int32 TeamMemberType = 1;
+	int32 OrgType = 2;
+}
+  message ResponseGetDefaultUser
+{
+	google.protobuf.StringValue UserId = 1;
+}
+
+
+message RequestCheckWeightLkSecret
+{
+ google.protobuf.StringValue MainWeightId=1;
+	google.protobuf.StringValue SubWeightId=2;
+
+
+}
+
+
+message ResponseCheckWeightLkSecret
+{
+	 bool IsSuccess=1;
+	 google.protobuf.StringValue Message=2;
+	 bool Value=3;
+}
+message RequestGetListLKSecretUpToLoggin
+{
+	 google.protobuf.StringValue LKSecretId=1;
+
+}
+
+
+  message ResponseGetListLKSecretUpToLoggin
+{
+	 repeated google.protobuf.StringValue LKSecretIds=1;
+	
+}

@@ -1,0 +1,16 @@
+using _4EPlatform.Domain.Models.CaseModels;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Metadata.Builders;
+
+namespace _4EPlatForm.Infrastrucure.Configurations
+{
+    public class CaseConfigration : GenricConfigration<Case, Guid>
+    {
+        public override void Configure(EntityTypeBuilder<Case> builder)
+        {
+            base.Configure(builder);
+            builder.Property(x => x.IsClaimed)
+                .HasDefaultValue(true);
+        }
+    }
+}

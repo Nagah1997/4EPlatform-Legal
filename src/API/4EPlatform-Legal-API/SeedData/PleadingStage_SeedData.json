@@ -1,0 +1,195 @@
+[
+  //طلب
+  {
+    "Id": "0407b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "إعداد صحيفة ابتدائية",
+    "NameEn": "Preparing a primary school newspaper",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingData": 1,
+    "pleadingType": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "1417b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "إعداد صحيفة نقض",
+    "NameEn": "Preparing a high-level newspaper",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingData": 1,
+    "pleadingType": 2,
+    "IsSeed": true
+  },
+  {
+    "Id": "2427b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "تقديم مطالبة للاداء",
+    "NameEn": "Submitting a performance claim",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "pleadingData": 1,
+    "IsExecution": true,
+    "pleadingType": 3,
+    "IsSeed": true
+  },
+  {
+    "Id": "3407b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "إعداد صحيفة استئناف",
+    "NameEn": "Preparing an appeal brief",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingType": 4,
+    "pleadingData": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "3407b4ad-cd15-4069-783b-08dd8677efdc",
+    "NameAr": "طلب تنفيذ",
+    "NameEn": "Judicial enforcement",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": true,
+    "pleadingType": 5,
+    "pleadingData": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "3407b4ad-cd15-4069-783b-08dd8777efdc",
+    "NameAr": "طلب منازعة تنفيذ ",
+    "NameEn": "Request to contest implementation",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": true,
+    "pleadingType": 6,
+    "pleadingData": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "9409b4ad-cd15-4069-803b-08dd8887efdc",
+    "NameAr": "طلب معاودة سير",
+    "NameEn": "Request To Resume",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingType": 7,
+    "pleadingData": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "9409b4ad-cd15-4069-553b-08dd8887efdc",
+    "NameAr": "طلب تصحيح حكم",
+    "NameEn": "RequesToChangetheRuling",
+    "IsExecution": false,
+    "pleadingType": 18,
+    "pleadingData": 1,
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsSeed": true
+  },
+  {
+    "Id": "9409b4ad-cd15-4069-443b-08dd8887efdc",
+    "NameAr": "طلب تفسير حكم",
+    "NameEn": "RequestForInterpretationOftheRuling",
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingType": 19,
+    "pleadingData": 1,
+    "IsSeed": true
+  },
+  {
+    "Id": "9409b4ad-cd15-4069-813b-08dd8887efdc",
+    "NameAr": "طلب  التماس",
+    "NameEn": "petition",
+    "IsExecution": false,
+    "pleadingType": 8,
+    "pleadingData": 1,
+    "LKCaseStatusId": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsSeed": true
+  },
+  //  //منظورة
+  ///////////
+  {
+    "Id": "4457b4ad-cd15-4069-783b-01dd8887efdc",
+    "NameAr": "ابتدائية التماس",
+    "NameEn": "Elementary لpetition",
+    "IsExecution": false,
+    "pleadingType": 9,
+    "pleadingData": 2,
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsSeed": true
+  },
+  {
+    "Id": "7407b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "منازعة تنفيذ",
+    "NameEn": "contest Implement",
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": true,
+    "pleadingType": 10,
+    "pleadingData": 5,
+    "IsSeed": true
+  },
+  {
+    "Id": "4457b4ad-cd15-4069-783b-02dd8887efdc",
+    "NameAr": "ابتدائية معادة",
+    "NameEn": "Elementary Back",
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingType": 11,
+    "pleadingData": 2,
+    "IsSeed": true
+  },
+  {
+    "Id": "4427b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "ابتدائية",
+    "NameEn": "Elementary",
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingType": 12,
+    "pleadingData": 2,
+    "IsSeed": true
+  },
+  {
+    "Id": "6427b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "عليا",
+    "NameEn": "high",
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "pleadingType": 13,
+    "pleadingData": 3,
+    "IsSeed": true
+  },
+  {
+    "Id": "5407b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "استئناف",
+    "NameEn": "appeal",
+    "IsExecution": false,
+    "pleadingType": 15,
+    "pleadingData": 4,
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsSeed": true
+  },
+  {
+    "Id": "8407b4ad-cd15-4069-783b-03dd8887efdc",
+    "NameAr": "استئناف معاد",
+    "NameEn": "appeal Back",
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "pleadingType": 16,
+    "pleadingData": 4,
+    "IsExecution": false,
+    "IsSeed": true
+  },
+  {
+    "Id": "3423b4ad-cd15-4069-783b-03dd8887efdc",
+    "NameAr": "ابتدائية تغيير حكم",
+    "NameEn": "ChangetheRulingElementary",
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "pleadingType": 22,
+    "pleadingData": 2,
+    "IsExecution": false,
+    "IsSeed": true
+  },
+  {
+    "Id": "4414b4ad-cd15-4069-783b-04dd8887efdc",
+    "NameAr": "ابتدائية تفسير حكم",
+    "NameEn": "InterpretationtheRulingElementary",
+    "pleadingType": 23,
+    "pleadingData": 2,
+    "LKCaseStatusId": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "IsExecution": false,
+    "IsSeed": true
+  }
+]

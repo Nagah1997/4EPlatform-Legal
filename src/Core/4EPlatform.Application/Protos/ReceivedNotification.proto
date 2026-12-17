@@ -1,0 +1,179 @@
+﻿syntax = "proto3";
+option csharp_namespace = "Notification.Aggregator.Protos";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+service ReceivedNotificationServices {
+   rpc GetAllReceivedNotification (ReceivedNotificationRequest) returns (ReceivedNotificationResponse);
+   rpc GetReportData (GetReportDataRequest) returns (GetReportDataResponse);
+   rpc SendManyNotifications (SendManyNotificationsRequest) returns (SendManyNotificationsResponse);
+   rpc SendDynamicNotifications (SendDynamicNotificationsRequest) returns (SendDynamicNotificationsResponse);
+   rpc SendDynamicNotificationsList (SendDynamicNotificationsListRequest) returns (SendDynamicNotificationsListResponse);
+
+}
+message     GetReportDataResponse {
+    string Message = 1;
+}
+
+message  GetReportDataRequest {
+    string Title = 1;
+    string TitleEn = 2;
+    string MessageAr = 3;
+    string MessageEn = 4;
+    string SenderId = 5;
+    string ReceiverId = 6;
+    string ReceiverEmail = 7;
+    SettingStatuss SettingStaus = 8;
+    string ActionUrl = 9;
+    int64 WorkspaceKey = 10;
+    bool SendSignalR = 11;
+    string reportTitle = 12;
+    string Date = 13;
+    int64 workspaceKeyTo =14;
+
+}
+
+message     SendManyNotificationsResponse {
+    string Message = 1;
+}
+
+message  SendManyNotificationsRequest {
+    string Title = 1;
+    string TitleEn = 2;
+    string MessageAr = 3;
+    string MessageEn = 4;
+    string SenderId = 5;
+    repeated ReceiversProto Receivers = 6;
+    SettingStatuss SettingStaus = 7;
+    string ActionUrl = 8;
+    bool SendSignalR = 9;
+    string reportTitle = 10;
+    string Date = 11;
+    int64 WorkspaceKey = 12;
+
+}
+message ReceiversProto {
+    string ReceiverId = 1;
+    string ReceiverEmail = 2;
+}
+enum SettingStatuss {
+    Received = 0;
+    Delayed = 1;
+    Remainder = 2;
+    Escalation = 3;
+    Accepted = 4;
+    Refused = 5;
+    Transormed = 6;
+    DelayingSolve = 7;
+    Solved = 8;
+    CloseRequest = 9;
+    ReOpenRequest = 10;
+    Added = 11;
+    Rejected = 12;
+    AttributionRequest = 13;
+    ReOrderRequest = 14;
+    AcceptDelegation = 15;
+    RejectDelegation = 16;
+    AddDelegation = 17;
+    AddProceedingMember = 18;
+    AddNote = 19;
+    AddNewCommite = 20;
+    AddNewApproval = 21;
+    AddRating = 22;
+    BackrestDone = 23;
+    Feasibility_study = 24;
+    Close_Project = 25;
+    AddPermission = 26;
+    EditPermission = 27;
+    CancelPermission = 28;
+    renewalPermission = 29;
+    AcceptAndNotPublished = 30;
+    AcceptPermission = 31;
+    RejectPermission = 32;
+    AcceptPermissionReminder = 33;
+    AcceptRequest = 34;
+    AddJudgementGround = 35;
+    Approvment = 36;
+    Studies =37;
+    DoucmentArchive = 38;
+    Defenses =39;
+    Shares =40;
+    Tasks =41;
+}
+message ReceivedNotificationRequest {
+    string receiverId = 1;
+    int32 PageIndex = 2;
+	int32 PageSize = 3;
+    string SubsystemId =4;
+    google.protobuf.StringValue TenantId =5;
+    repeated int32 CardTypes = 6;
+    google.protobuf.StringValue Title = 7;
+
+}
+
+message ReceivedNotificationResponse {
+    repeated ReceivedNotificationDto ReceivedNotificationDto=1;
+    int32 PageIndex = 2;
+	int32 TotalPages = 3;
+	int32 TotalItems = 4;
+	int32 PageSize = 5;
+    int32 CountNotReaded = 6;
+    int32 notificationCount=7;
+
+}
+
+message ReceivedNotificationDto{
+    string Id=1;
+    int64 WorkSpacekey =2;
+    string Title =3;
+    string CreatedOn=4;
+    bool Readed =5;
+    string ActionUrl=6;
+    string MessageEn=7;
+    string MessageAr=8;
+    string TitleEn =9;
+    int64 workspaceKeyTo =10;
+    string subsystemid=11;
+    string cardname=12;
+    string MainclassificationId = 13;
+    repeated DynamicFieldProto DynamicFields = 14;
+
+}
+
+message  SendDynamicNotificationsRequest {
+    int32 CardType = 1;
+    int32 ActionType = 2;
+    string SenderId = 3;
+    repeated ReceiversProto Receivers = 4;
+    repeated DynamicFieldProto DynamicFields = 5;
+    string ActionUrl = 6;
+    bool SendSignalR = 7;
+    string reportTitle = 8;
+    string Date = 9;
+    int64 WorkspaceKey = 10;
+
+}
+message     SendDynamicNotificationsResponse {
+    string Message = 1;
+}
+message DynamicFieldProto
+{
+    string FieldTitle = 1;
+    string FieldValue = 2;
+}
+
+message SendDynamicNotificationsListRequest {
+    repeated SendDynamicNotificationsRequest Requests = 1;
+}
+
+message SendDynamicNotificationsItemResult {
+    int32 Index = 1;
+    bool IsSuccess = 2;
+    string Message = 3;
+}
+
+message SendDynamicNotificationsListResponse {
+    repeated SendDynamicNotificationsItemResult Results = 1;
+    int32 SuccessCount = 2;
+    int32 FailureCount = 3;
+}

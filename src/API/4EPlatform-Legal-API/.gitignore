@@ -1,0 +1,5 @@
+﻿# Ignore Visual Studio user settings
+*.user
+*.csproj.user
+.vs/
+*.user
